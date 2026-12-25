@@ -1,7 +1,6 @@
 import React, { useState } from "react";
 import { submitContact } from "../services/api";
 import { Helmet } from "react-helmet-async";
-import { Analytics } from "@vercel/analytics/react";
 
 const Contact = () => {
   const [formData, setFormData] = useState({

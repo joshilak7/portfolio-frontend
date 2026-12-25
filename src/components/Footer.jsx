@@ -1,25 +1,8 @@
-import React, { useState, useEffect } from "react";
+import React from "react";
 import { Link } from "react-scroll";
 
 const Footer = () => {
-  const [showScrollTop, setShowScrollTop] = useState(false);
   const currentYear = new Date().getFullYear();
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setShowScrollTop(window.scrollY > 300);
-    };
-
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const scrollToTop = () => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth",
-    });
-  };
 
   const socialLinks = [
     {
@@ -372,13 +355,6 @@ const Footer = () => {
             font-size: 0.85rem;
           }
 
-          .scroll-top {
-            width: 45px;
-            height: 45px;
-            bottom: 20px;
-            right: 20px;
-            font-size: 1.1rem;
-          }
         }
 
         @media (max-width: 480px) {
@@ -427,8 +403,7 @@ const Footer = () => {
           }
 
         .footer-link:focus,
-        .social-link:focus,
-        .scroll-top:focus {
+        .social-link:focus {
           outline: 2px solid var(--primary);
           outline-offset: 2px;
         }

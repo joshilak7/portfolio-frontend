@@ -1,12 +1,13 @@
 import React, { useEffect, useRef } from "react";
 import { Helmet } from "react-helmet-async";
-import { Analytics } from "@vercel/analytics/react";
 
 const About = () => {
   const aboutTextRef = useRef(null);
   const aboutImgRef = useRef(null);
 
   useEffect(() => {
+    const aboutTextElement = aboutTextRef.current;
+    const aboutImgElement = aboutImgRef.current;
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -19,12 +20,12 @@ const About = () => {
       { threshold: 0.1 }
     );
 
-    if (aboutTextRef.current) observer.observe(aboutTextRef.current);
-    if (aboutImgRef.current) observer.observe(aboutImgRef.current);
+    if (aboutTextElement) observer.observe(aboutTextElement);
+    if (aboutImgElement) observer.observe(aboutImgElement);
 
     return () => {
-      if (aboutTextRef.current) observer.unobserve(aboutTextRef.current);
-      if (aboutImgRef.current) observer.unobserve(aboutImgRef.current);
+      if (aboutTextElement) observer.unobserve(aboutTextElement);
+      if (aboutImgElement) observer.unobserve(aboutImgElement);
     };
   }, []);
 
