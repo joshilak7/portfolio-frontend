@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import emailjs from "@emailjs/browser";
+import { submitContact } from "../services/api";
 import { Helmet } from "react-helmet-async";
 import { Analytics } from "@vercel/analytics/react";
 
@@ -30,11 +30,7 @@ const Contact = () => {
     setSuccess(false);
 
     try {
-      const serviceID = "service_6st8c7j";
-      const templateID = "template_k8juz5k";
-      const publicKey = "HLWK7Nm8fBGlwRTwn";
-
-      await emailjs.send(serviceID, templateID, formData, publicKey);
+      await submitContact(formData);
 
       setSuccess(true);
       setFormData({
@@ -48,7 +44,7 @@ const Contact = () => {
       setTimeout(() => setSuccess(false), 5000);
     } catch (err) {
       console.error(err);
-      setError("Error sending message. Please try again later.");
+      setError(err.message || "Error sending message. Please try again later.");
     } finally {
       setLoading(false);
     }

@@ -79,7 +79,7 @@ function App() {
         <h3>Loading Portfolio...</h3>
       </div>
     ),
-    []
+    [],
   );
 
   if (loading) {
