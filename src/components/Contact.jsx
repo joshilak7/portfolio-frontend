@@ -59,8 +59,8 @@ const Contact = () => {
     {
       icon: "fas fa-phone",
       title: "Phone",
-      value: "+91 12345 67890",
-      link: "tel:+911234567890",
+      value: "+91 98765 43210",
+      link: "tel:+919876543210",
     },
     {
       icon: "fas fa-map-marker-alt",
