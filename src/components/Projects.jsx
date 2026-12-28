@@ -14,7 +14,7 @@ const ProjectCard = memo(({ project, index }) => {
           observer.disconnect();
         }
       },
-      { threshold: 0.1, rootMargin: "50px" }
+      { threshold: 0.1, rootMargin: "50px" },
     );
 
     if (cardRef.current) {
@@ -201,21 +201,21 @@ const Projects = () => {
     () => [
       {
         id: 1,
-        title: "Authentication System",
+        title: "Car Rental Platform",
         description:
-          "A secure authentication system with user registration, login, JWT-based authorization, protected routes, password encryption, and role-based access control.",
-        technologies: ["Vue.js", "Firebase Auth", "SCSS", "JWT", "PWA"],
-        liveUrl: "https://frontend-blond-pi-19.vercel.app/login",
+          "A modern car rental application with real-time availability checking, booking management, and user reviews.",
+        technologies: ["React", "Express", "tailwindcss", "MongoDB", "SEO"],
+        liveUrl: "https://dhwanitourist.vercel.app/",
         githubUrl: "https://github.com/joshilak7",
         imageColor: "linear-gradient(45deg, var(--secondary), var(--accent))",
       },
       {
         id: 2,
-        title: "Task Management App",
+        title: "Qistagram",
         description:
           "A productivity application for organizing tasks, setting deadlines, and tracking progress with real-time updates and team collaboration features.",
-        technologies: ["Vue.js", "Firebase", "SCSS", "PWA", "Chart.js"],
-        liveUrl: "#",
+        technologies: ["React", "Node.js", "tailwindcss", "MongoDB", "PWA"],
+        liveUrl: "https://front-quista.vercel.app/",
         githubUrl: "https://github.com/joshilak7",
         imageColor: "linear-gradient(45deg, var(--secondary), var(--accent))",
       },
@@ -236,7 +236,7 @@ const Projects = () => {
         imageColor: "linear-gradient(45deg, var(--accent), var(--primary))",
       },
     ],
-    []
+    [],
   );
 
   const [visibleProjects, setVisibleProjects] = useState(2);
@@ -270,7 +270,7 @@ const Projects = () => {
 
   const projectsToRender = useMemo(
     () => projects.slice(0, visibleProjects),
-    [projects, visibleProjects]
+    [projects, visibleProjects],
   );
 
   return (
