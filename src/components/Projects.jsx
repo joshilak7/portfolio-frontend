@@ -231,7 +231,7 @@ const Projects = () => {
           "Leaflet.js",
           "Local Storage",
         ],
-        liveUrl: "#",
+        liveUrl: "https://weather-dashboard-psi.vercel.app/",
         githubUrl: "https://github.com/joshilak7",
         imageColor: "linear-gradient(45deg, var(--accent), var(--primary))",
       },

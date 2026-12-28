@@ -235,7 +235,7 @@ const Contact = () => {
                       </p>
                     </div>
                   </div>
-                )
+                ),
               )}
             </div>
 
@@ -401,7 +401,7 @@ const Contact = () => {
                         "all 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94)",
                       width: "100%",
                     }}
-                    placeholder="+91 12345 67890"
+                    placeholder="+91 98765 43210"
                   />
                 </div>
 

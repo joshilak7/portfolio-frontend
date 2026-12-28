@@ -27,7 +27,6 @@ const Footer = () => {
     { label: "About", to: "about" },
     { label: "Projects", to: "projects" },
     { label: "Contact", to: "contact" },
-    { label: "Resume", url: "/resume.pdf" },
   ];
 
   return (
@@ -81,7 +80,7 @@ const Footer = () => {
                 >
                   {link.label}
                 </Link>
-              )
+              ),
             )}
           </div>
 
