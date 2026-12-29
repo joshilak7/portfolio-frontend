@@ -57,10 +57,10 @@ const Contact = () => {
       link: "mailto:luckyjoshi659@gmail.com",
     },
     {
-      icon: "fas fa-phone",
-      title: "Phone",
-      value: "+91 98765 43210",
-      link: "tel:+919876543210",
+      icon: "fab fa-whatsapp",
+      title: "WhatsApp",
+      value: "Chat with me on WhatsApp",
+      link: "https://wa.me/+918000263262",
     },
     {
       icon: "fas fa-map-marker-alt",
